@@ -1,6 +1,8 @@
 # AI-AWS-GPU-EC2-Config
 
-#This is old and will probably be slightly different with contemporary dependencies. conceptual
+#This is old and will probably be slightly different with contemporary dependencies. conceptual.
+
+### ORIGINAL COMMIT BEFORE 2020 AD.
 
 DETAILS CONFIGURATION FOR A GPU EC2 INSTANCE ON A VIRTUAL AWS CLOUD SERVER
 
